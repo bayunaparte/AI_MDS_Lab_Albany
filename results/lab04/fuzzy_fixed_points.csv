@@ -1,0 +1,6 @@
+T_C,RH_pct,expected,ventilation_pct
+10,30,low,18.94929078
+20,50,medium,50
+35,50,high,82.32936592
+25,80,high,83.80420819
+40,80,high,84.23332777
