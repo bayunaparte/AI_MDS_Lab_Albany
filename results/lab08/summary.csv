@@ -1,0 +1,4 @@
+method,median_test_rmse,sd_test_rmse,median_runtime_s
+GA pop=100,5829.378658,0.001916875,0.02610995
+GA pop=40,5829.379273,0.017413482,0.01399535
+OLS,5829.378522,0,NaN
